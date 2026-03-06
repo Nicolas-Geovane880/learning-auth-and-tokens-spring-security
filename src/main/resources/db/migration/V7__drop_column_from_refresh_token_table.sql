@@ -1,0 +1,2 @@
+ALTER TABLE refresh_token
+DROP COLUMN is_expired;

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring.security
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      initialization-fail-timeout: 0
+
+  jpa:
+    hibernate:
+      ddl-auto: none

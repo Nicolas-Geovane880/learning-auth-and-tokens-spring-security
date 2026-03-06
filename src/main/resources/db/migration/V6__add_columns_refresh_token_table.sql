@@ -1,0 +1,5 @@
+ALTER TABLE refresh_token
+ADD COLUMN is_revoked TINYINT(1) NOT NULL DEFAULT 1;
+
+ALTER TABLE refresh_token
+ADD COLUMN is_expired TINYINT(1) NOT NULL DEFAULT 1;
